@@ -1,0 +1,559 @@
+html {
+  font-family: 'Noto Sans JP', sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.pop {
+  font-family: 'Poppins', sans-serif;
+}
+
+.container {
+  width: 90%;
+  max-width: 1120px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+/* Header */
+
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 100;
+  padding: 10px 0;
+  background-color: bisque;
+}
+
+.logo img {
+  width: 100px;
+  display: flex;
+  gap: 40px;
+}
+
+.header-list {
+  display: flex;
+  gap: 40px;
+}
+
+.header-list button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.5s;
+}
+
+.header-list button:hover {
+  color: brown;
+}
+
+/* HERO */
+
+
+#hero {
+  background-image: url("/images/cafe-inside.png");
+  background-position: center;
+  background-size: cover;
+  height: 520px;
+  border-radius: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 80px;
+  margin-bottom: 90px;
+  overflow: hidden;
+  position: relative;
+}
+
+#hero::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-color: black;
+  top: 0;
+  left: 0;
+  opacity: 0.3;
+  z-index: 1;
+}
+
+.hero-inner {
+  z-index: 2;
+  color: white;
+  text-align: center;
+}
+
+.hero-inner h2 {
+  font-size: 50px;
+  margin-bottom: 10px;
+}
+
+/* Concept */
+
+#concept {
+  margin-bottom: 120px;
+}
+
+.heading {
+  font-family: 'Dancing Script', cursive;
+  font-size: 130px;
+  color: brown;
+  opacity: 0.2;
+  position: absolute;
+  top: 0;
+  right: 0;
+  z-index: -1;
+}
+
+.title {
+  font-size: 20px;
+  color: brown;
+  margin-bottom: 60px;
+}
+
+.column-2 {
+  width: 48%;
+}
+
+.text {
+  line-height: 2;
+}
+
+.concept-img {
+  background-image: url("/images/concept.png");
+  background-position: center;
+  background-size: cover;
+  height: 340px;
+  border-radius: 20px;
+}
+
+/* Menu */
+
+#menu {
+  margin-bottom: 120px;
+}
+
+.menu-inner {
+  margin-bottom: 40px;
+}
+
+.column-30 {
+  width: 55%;
+}
+
+.column-20 {
+  width: 40%;
+}
+
+#menu img {
+  border-radius: 20px;
+}
+
+.btn {
+  margin-top: 40px;
+  padding: 12px 30px;
+  background-color: brown;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.5s;
+}
+
+.btn:hover {
+  background-color: chocolate;
+}
+
+/* Information */
+
+#info {
+  margin-bottom: 80px;
+}
+
+.info-inner {
+  margin-bottom: 40px;
+}
+
+.column-40 {
+  width: 30%;
+}
+
+.column-55 {
+  width: 50%;
+}
+
+#info img {
+  border-radius: 20px;
+}
+
+li {
+  list-style: none;
+}
+
+/* Greet */
+
+.greet {
+  background-image: url("/images/logo.png");
+  background-position: center;
+  background-size: contain;
+  background-repeat: no-repeat;
+  height: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  margin-bottom: 90px;
+}
+
+greet::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(255,255,255,0.6);
+}
+
+.word {
+  z-index: 2;
+  font-size: 40px;
+  font-family: "Playfair Display", serif;
+}
+
+/* Footer */
+
+footer {
+  background-color: bisque;
+  padding: 30px 0;
+  margin-top: 100px;
+}
+
+.footer-logo img {
+  width: 200px;
+}
+
+.footer-list {
+  display: flex;
+  gap: 40px;
+}
+
+.footer-list button {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* Menu Page */
+
+#hero2 {
+  background-image: url("/images/menu.png");
+  background-position: center;
+  background-size: cover;
+  height: 520px;
+  border-radius: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 80px;
+  margin-bottom: 90px;
+  position: relative;
+  overflow: hidden;
+}
+
+#hero2::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-color: black;
+  opacity: 0.3;
+}
+
+.hero2-inner {
+  z-index: 2;
+  color: white;
+  text-align: center;
+}
+
+.hero2-inner h2 {
+  font-size: 50px;
+}
+
+/* Menu Grid */
+
+.food-menu,
+.drink-menu,
+.desert-menu {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-top: 40px;
+  text-align: center;
+}
+
+.menu-logo {
+  font-size: 50px;
+  border-bottom: 5px solid gray;
+}
+
+.menu-photo {
+  width: 100%;
+  padding-top: 100%;
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.menu-photo img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* =========================
+   スマホ対応（768px以下）
+========================= */
+@media (max-width: 768px) {
+
+  /* ===== 共通 ===== */
+  .flex {
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .container {
+    width: 92%;
+  }
+
+  /* ===== ヘッダー ===== */
+  header {
+    padding: 5px 0;
+  }
+
+  .header-list {
+    flex-direction: row;
+    gap: 15px;
+  }
+
+
+  nav {
+  margin-left: auto;
+  }
+
+  .header-list li {
+    margin-left: 0;
+  }
+
+  .logo {
+    font-size: 20px;
+  }
+
+  /* ===== HERO ===== */
+  #hero,
+  #hero2 {
+    height: 340px;
+    border-radius: 20px;
+    margin-top: 70px;
+  }
+
+  .hero-inner h2,
+  .hero2-inner h2 {
+    font-size: 30px;
+  }
+
+  .hero-inner p {
+    font-size: 14px;
+  }
+
+  /* ===== 見出し ===== */
+  .heading {
+    font-size: 60px;
+    right: 0;
+    transform: translateY(-30%);
+  }
+
+  .title {
+    font-size: 18px;
+    margin-bottom: 30px;
+  }
+
+  /* ===== コンセプト ===== */
+  #concept .flex {
+    flex-direction: column;
+  }
+
+  .column-2 {
+    width: 100%;
+  }
+
+  #concept h4 {
+    font-size: 20px;
+    margin-bottom: 30px;
+    line-height: 1.6;
+  }
+
+  .concept-img {
+    margin-top: 30px;
+    height: 250px;
+  }
+
+  /* ===== トップのメニュー ===== */
+  .menu-inner {
+    flex-direction: column;
+  }
+
+  .column-20,
+  .column-30 {
+    width: 100%;
+  }
+
+  .column-20 {
+    margin-top: 30px;
+  }
+
+  #menu h4 {
+    font-size: 20px;
+    line-height: 1.6;
+  }
+
+
+  .column-20 .btn {
+    width: auto;          
+    max-width: 260px;     
+    margin: 30px auto;   
+    display: block;       
+    text-align: center;
+  }
+
+
+  /* ===== インフォ ===== */
+ #info {
+    transform: translateY(-70px);
+  }
+
+
+  .info-inner {
+    flex-direction: column;
+  }
+
+  .column-40,
+  .column-55 {
+    width: 100%;
+  }
+
+  .column-40 {
+    margin-left: 0;
+  }
+
+  .column-40 li {
+    margin-left: 0;
+    padding-bottom: 20px;
+  }
+
+  .column-55 {
+    margin-right: 0;
+    margin-top: 30px;
+  }
+
+
+  /* ===== メニュー一覧（menu.html） ===== */
+  .food-menu,
+  .drink-menu,
+  .desert-menu {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+
+  .menu-logo {
+    font-size: 32px;
+    border-bottom: 3px solid gray;
+  }
+
+  .menus h6 {
+    font-size: 14px;
+  }
+
+  .menus p {
+    font-size: 12px;
+  }
+
+  /* ====== 締めのあいさつ ===== */
+  .greet {
+    height: 220px;
+    margin-bottom: 50px;
+  }
+
+  .word {
+    font-size: 24px;
+    text-align: center;
+    line-height: 1.4;
+    padding: 0 20px;
+  }
+
+  /* ===== フッター ===== */
+  footer .flex {
+    flex-direction: row;
+    gap: 20px;
+    align-items: flex-start;
+  }
+
+  .footer-list {
+    flex-direction: row;
+    gap: 15px;
+  }
+
+  .footer-list li {
+    margin-left: 0;
+  }
+
+}
+
+/* Fade Animation */
+
+.fadeUp {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: 1.5s;
+}
+
+.fadeUp.showUp {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.fadeLeft {
+  opacity: 0;
+  transform: translateX(60px);
+  transition: 1.5s;
+}
+
+.fadeLeft.showLeft {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.fadeRight {
+  opacity: 0;
+  transform: translateX(-60px);
+  transition: 1.5s;
+}
+
+.fadeRight.showRight {
+  opacity: 1;
+  transform: translateX(0);
+}
